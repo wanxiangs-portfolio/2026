@@ -2420,12 +2420,11 @@
 
           <div class="about-layout">
             <div class="about-copy">
-              <p>I am a <strong>Senior Content and Data Specialist at SAYS.com</strong> under REV Media / Media Prima, working across editorial, analytics, video, social media, and AI automation. Over 7 years, I have consistently delivered and exceeded editorial KPIs, ranking as the <strong>team's top writer by page views for 5 years</strong> and generating more than <strong>50 million page views</strong>.</p>
-              <p>My editorial expertise spans social news, politics, personal finance, global events, explainers, and human interest stories. Beyond writing, I identify and develop stories with strong cross-medium potential, including <strong>the "Malaysian Stories" video series</strong> that generated more than <strong>20 million views within a year</strong>.</p>
-              <p>I lead SAYS' editorial analytics initiatives, producing <strong>30+ in-depth reports</strong> over the past 5 years and developing a <strong>Gemini API-powered master sheet</strong> that provides content recommendations, automates reporting, surfaces performance insights, generates weekly summaries, and identifies reposting opportunities. These data-driven improvements <strong>contributed to up to 20% growth in page views</strong> for individual writers.</p>
-              <p>My role combines creative storytelling with data-driven decision-making. Despite managing dual responsibilities across content production and analytics, I have consistently achieved page view targets while driving data-driven initiatives that <strong>improve editorial efficiency and audience growth</strong>. I have also taken on leadership responsibilities, including <strong>mentoring an executive within the Growth team</strong>.</p>
-              <p>Throughout my career, I have focused on working smarter by continuously learning and adapting to new tools and technologies. I independently developed my data analytics capabilities, <strong>combining editorial instincts with analytics, automation</strong>, and AI to improve workflows, uncover insights, and make better content decisions. My efforts in this area, including my contributions to GEO products, have also <strong>earned recognition</strong> from the company's CEO, COO, and CTO.</p>
-              <p>Outside SAYS, I bring over <strong>10 years of freelance marketing experience</strong> across META Ads, Google Search Ads, TikTok Ads, YouTube Ads, AI-generated retargeting videos, content strategy, social media planning, reporting, and client creative direction - skills that continue to strengthen my approach to audience growth and content performance in my full-time role.</p>
+              <p>I am a <strong>Senior Content &amp; Data Specialist</strong> at SAYS.com under REV Media / Media Prima, working across editorial, analytics, video, social media, and AI automation.</p>
+              <p>Over the past seven years, I have ranked as SAYS&rsquo; <strong>top writer by page views for five years</strong>, accumulating <strong>50M+ page views</strong> across social news, politics, personal finance, global events, explainers, and human interest stories. Beyond writing, I identify stories with strong cross-medium potential. The <strong>&ldquo;Malaysian Stories&rdquo; video series</strong>, which I co-produced, generated <strong>20M+ views within a year</strong>, with one video winning at the MDA d&rsquo;Awards 2026.</p>
+              <p>On the data side, I lead SAYS&rsquo; editorial analytics work, producing <strong>30+ in-depth performance reports</strong> and building a <strong>Gemini API-powered pipeline</strong> that automates content recommendations, reporting, and <strong>weekly summaries</strong>. These improvements contributed to up to <strong>20% growth in page views</strong> per writer, with the work earning recognition from the company&rsquo;s CEO and CTO.</p>
+              <p>I developed these capabilities independently, combining editorial instincts with automation and AI to improve workflows and uncover audience insights, including contributions to REV Media&rsquo;s GEO product development. I have also <strong>supervised a junior data executive</strong>, mentored several interns, and conducted data analytics workshops at INTI International University and Taylor&rsquo;s University.</p>
+              <p>Outside SAYS, I bring <strong>10+ years of freelance digital marketing experience</strong> across Meta Ads, Google Search Ads, TikTok Ads, YouTube Ads, AI-generated video production, content strategy, and client creative direction. I have also directed and produced <strong>over a dozen video ad creatives</strong>, all of which shape how I approach audience growth and content performance.</p>
             </div>
             <aside class="expertise-panel">
               <h3>Core Expertise</h3>
@@ -3536,7 +3535,7 @@
             </div>
 
             <div class="subtab-panel active" id="articles-finance-business">
-              <div class="portfolio-collection" data-initial-count="6" data-item-count="13">
+              <div class="portfolio-collection" data-initial-count="6" data-item-count="14">
                 <div class="portfolio-grid">
 <a class="embed-card article-card portfolio-item" href="https://says.com/my/news/explained-why-malaysia-import-oil-gas-despite-producing-own-fuel-global-price-hikes-affect" target="_blank" rel="noopener">
                   <div class="article-image">
@@ -3586,6 +3585,16 @@
                     <span class="article-source">SAYS.com</span>
                     <h3 class="article-card-title">This Is How DOSM Defines B40, M40 &amp; T20 Income Groups. Check Which One You Fall Under Here</h3>
                     <div class="tag-row"><span class="tag blue">Article</span><span class="tag">Finance/business</span><span class="tag">Interactive articles, built with AI</span></div>
+                  </div>
+                </a>
+                <a class="embed-card article-card portfolio-item" href="https://says.com/my/tech/klang-silicon-valley-apple-sues-malaysian-born-openai-exe-lawsuit" target="_blank" rel="noopener">
+                  <div class="article-image">
+                    <img src="https://media.says.com/2026/07/From-Klang-To-Silicon-Valley-Apple-Sues-Malaysian-Born-OpenAI-Exec-In-High-Stakes-Lawsuit.jpg" alt="">
+                  </div>
+                  <div class="card-meta">
+                    <span class="article-source">SAYS.com</span>
+                    <h3 class="article-card-title">From Klang To Silicon Valley: Apple Sues Malaysian-Born OpenAI Exec In High-Stakes Lawsuit</h3>
+                    <div class="tag-row"><span class="tag blue">Article</span><span class="tag">Finance/business</span></div>
                   </div>
                 </a>
                 <a class="embed-card article-card portfolio-item" href="https://says.com/my/news/top-15-countries-most-affected-the-strait-of-hormuz-closure" target="_blank" rel="noopener">
@@ -4979,6 +4988,151 @@
         }
       });
     });
+  </script>
+  <script>
+    const PORTFOLIO_TRACKING_ENDPOINT = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+
+    function getPortfolioTrackingCode() {
+      const params = new URLSearchParams(window.location.search);
+      const queryCode = params.get("c");
+      const singleCodeQuery = !queryCode && window.location.search.length > 1 && !window.location.search.includes("=")
+        ? window.location.search.slice(1)
+        : "";
+      const code = String(queryCode || singleCodeQuery || "")
+        .replace(/[^\w-]/g, "")
+        .slice(0, 40);
+
+      if (code) {
+        sessionStorage.setItem("portfolio_tracking_code", code);
+        return code;
+      }
+
+      return sessionStorage.getItem("portfolio_tracking_code") || "direct";
+    }
+
+    function cleanPortfolioTrackingLabel(value) {
+      return String(value || "")
+        .replace(/\s+/g, " ")
+        .trim()
+        .slice(0, 180);
+    }
+
+    function getPortfolioTrackingLabel(element) {
+      const preferredText = element.dataset.track
+        || element.getAttribute("aria-label")
+        || element.getAttribute("title")
+        || element.querySelector(".article-card-title, .embed-title, .dock-label, h3")?.textContent
+        || element.textContent
+        || element.href
+        || "Unnamed click";
+
+      return cleanPortfolioTrackingLabel(preferredText);
+    }
+
+    function getPortfolioSessionId() {
+      let sessionId = sessionStorage.getItem("portfolio_session_id");
+      if (!sessionId) {
+        sessionId = `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+        sessionStorage.setItem("portfolio_session_id", sessionId);
+      }
+      return sessionId;
+    }
+
+    function getPortfolioSessionStart() {
+      let startedAt = Number(sessionStorage.getItem("portfolio_session_started_at"));
+      if (!startedAt) {
+        startedAt = Date.now();
+        sessionStorage.setItem("portfolio_session_started_at", String(startedAt));
+      }
+      return startedAt;
+    }
+
+    function getPortfolioSessionClickCount() {
+      return Number(sessionStorage.getItem("portfolio_session_click_count") || "0");
+    }
+
+    function setPortfolioSessionClickCount(count) {
+      sessionStorage.setItem("portfolio_session_click_count", String(count));
+    }
+
+    function sendPortfolioTrackingEvent(eventName, label, targetUrl = "", extra = {}) {
+      if (!PORTFOLIO_TRACKING_ENDPOINT || PORTFOLIO_TRACKING_ENDPOINT.includes("PASTE_YOUR")) return;
+
+      const sessionStartedAt = getPortfolioSessionStart();
+      const payload = {
+        code: getPortfolioTrackingCode(),
+        sessionId: getPortfolioSessionId(),
+        event: eventName,
+        label: cleanPortfolioTrackingLabel(label),
+        pageTitle: document.title,
+        pageUrl: window.location.href,
+        path: window.location.pathname,
+        hash: window.location.hash,
+        targetUrl,
+        referrer: document.referrer,
+        timestamp: new Date().toISOString(),
+        timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || "",
+        viewport: `${window.innerWidth}x${window.innerHeight}`,
+        device: navigator.userAgent,
+        sessionStartedAt: new Date(sessionStartedAt).toISOString(),
+        durationMs: Math.max(0, Date.now() - sessionStartedAt),
+        sessionClickCount: getPortfolioSessionClickCount(),
+        ...extra
+      };
+
+      const body = JSON.stringify(payload);
+
+      if (navigator.sendBeacon) {
+        const blob = new Blob([body], { type: "text/plain;charset=UTF-8" });
+        navigator.sendBeacon(PORTFOLIO_TRACKING_ENDPOINT, blob);
+        return;
+      }
+
+      fetch(PORTFOLIO_TRACKING_ENDPOINT, {
+        method: "POST",
+        mode: "no-cors",
+        keepalive: true,
+        headers: { "Content-Type": "text/plain;charset=UTF-8" },
+        body
+      }).catch(() => {});
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      sendPortfolioTrackingEvent("page_view", document.title);
+
+      document.addEventListener("click", (event) => {
+        const clicked = event.target.closest("a, button, summary, [role='button'], [data-open-tab], [data-open-subtab]");
+        if (!clicked) return;
+
+        const clickCount = getPortfolioSessionClickCount() + 1;
+        setPortfolioSessionClickCount(clickCount);
+        const targetUrl = clicked.href || clicked.dataset.openTab || clicked.dataset.openSubtab || "";
+        sendPortfolioTrackingEvent("click", getPortfolioTrackingLabel(clicked), targetUrl, {
+          sessionClickCount: clickCount
+        });
+      }, true);
+    });
+
+    window.addEventListener("hashchange", () => {
+      sendPortfolioTrackingEvent("section_view", window.location.hash || "top");
+    });
+
+    let portfolioSessionEndSent = false;
+    function sendPortfolioSessionEnd() {
+      if (portfolioSessionEndSent) return;
+      portfolioSessionEndSent = true;
+      sendPortfolioTrackingEvent("session_end", "Session ended", "", {
+        sessionClickCount: getPortfolioSessionClickCount()
+      });
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") {
+        sendPortfolioSessionEnd();
+      }
+    });
+
+    window.addEventListener("pagehide", sendPortfolioSessionEnd);
   </script>
 </body>
 </html>
